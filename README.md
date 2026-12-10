@@ -4,6 +4,8 @@ Code and data for "Many AI Scientists Are Not Many Scientists: Measuring the Wit
 
 For each seed paper, the ideas that an AI system generates from the seed are compared with the human papers citing the same seed. Every output is summarized in two sentences, two LLM judges assign it two of seven method paradigms, and diversity is the within-seed effective number of paradigms (α).
 
+<p align="center"><img src="figures/overview.png" width="820" alt="Overview of the within-seed comparison"></p>
+
 There are two ways to use this repository.
 
 ## A. From the stored data (exact numbers of the paper)
@@ -27,6 +29,10 @@ Expected output of the first command (rows `two`):
 | gpt-oss 120B | Gemma 4 31B | 4.617 | 3.182 | 1.435 | [1.299, 1.571] |
 | Qwen3.5 122B | Qwen3.5 122B | 5.314 | 4.391 | 0.923 | [0.757, 1.090] |
 | Qwen3.5 122B | Gemma 4 31B | 4.617 | 3.431 | 1.186 | [1.061, 1.312] |
+
+The difference for every system and backbone LLM evaluated in the paper:
+
+<p align="center"><img src="figures/results.png" width="520" alt="Human minus AI difference in α for every system and backbone LLM"></p>
 
 ## B. From idea generation (a new sample)
 
