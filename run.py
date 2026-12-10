@@ -2,6 +2,7 @@
 
     python run.py                    # main comparison
     python run.py --title-abstract   # ideas summarized from title and abstract only
+    python run.py --labels work/labels.jsonl   # labels made with pipeline/ (see README)
 
 For every seed paper, n = 20 outputs are drawn without replacement from the human papers and from the
 AI ideas, R = 1,000 times. In each round alpha = exp(mean within-seed Shannon entropy of the paradigm
@@ -30,8 +31,10 @@ LABEL_SETS = {"two": lambda r: (r["primary"], r["secondary"]), "one": lambda r: 
 
 
 def read_jsonl(path):
-    with gzip.open(path, "rt", encoding="utf-8") as f:
-        return [json.loads(line) for line in f]
+    """One row per line. A later row for the same judge and output replaces an earlier one."""
+    with (gzip.open if str(path).endswith(".gz") else open)(path, "rt", encoding="utf-8") as f:
+        rows = [json.loads(line) for line in f]
+    return list({(r["judge"], r["model"], r["paper_id"], str(r["item"])): r for r in rows}.values())
 
 
 def load_labels(rows, pick):
@@ -104,11 +107,12 @@ def compare(pools, system, seeds, judge, label_set):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--title-abstract", action="store_true", help="use the idea labels of the title-and-abstract check")
+    ap.add_argument("--labels", default=DATA / "labels.jsonl.gz", help="label file (default: the stored labels)")
     ap.add_argument("--out", help="also write the rows to this CSV file")
     args = ap.parse_args()
 
     seeds = [r["paper_id"] for r in sorted(csv.DictReader(open(DATA / "seeds.csv", encoding="utf-8")), key=lambda r: int(r["order"]))]
-    rows = read_jsonl(DATA / "labels.jsonl.gz")
+    rows = read_jsonl(args.labels)
     if args.title_abstract:
         rows = [r for r in rows if r["model"] == HUMAN] + read_jsonl(DATA / "labels_ideas_title_abstract.jsonl.gz")
 
@@ -118,6 +122,8 @@ def main():
         pools = load_labels(rows, pick)
         for system in SYSTEMS:
             for judge in JUDGES:
+                if not pools[system]:
+                    continue
                 r = compare(pools, system, seeds, judge, label_set)
                 out.append(r)
                 print(f"{label_set:7}{system:22}{judge:7}{r['inputs']:>6}{r['human_alpha']:>8.3f}{r['system_alpha']:>8.3f}{r['diff']:>8.3f}   [{r['lo95']:.3f}, {r['hi95']:.3f}]")

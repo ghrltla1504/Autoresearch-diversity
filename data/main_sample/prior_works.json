@@ -1,0 +1,889 @@
+{
+"6c50e8db8d44a3399a78adb8fab2d7f81a029c33": [
+"Targeted Backdoor Attacks on Deep Learning Systems Using Data Poisoning",
+"Poisoning Attacks against Support Vector Machines",
+"Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision",
+"BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain",
+"Learning Transferable Visual Models From Natural Language Supervision",
+"Improved Deep Metric Learning with Multi-class N-pair Loss Objective",
+"Do ImageNet Classifiers Generalize to ImageNet?",
+"Yfcc100m: The new data in multimedia research"
+],
+"1fae35d17aca0ec5ceb866824a17c14a6f6b0ba1": [
+"Sharpness-Aware Minimization for Efficiently Improving Generalization",
+"The intriguing role of module criticality in the generalization of deep networks",
+"Wide Residual Networks",
+"Deep Residual Learning for Image Recognition",
+"A method for solving the convex programming problem with convergence rate O(1/k^2)"
+],
+"a50f7bcf8a998f3de11bc085b0f4dea32be19783": [
+"Decoupling Representation Learning from Reinforcement Learning",
+"Image Augmentation Is All You Need: Regularizing Deep Reinforcement Learning from Pixels",
+"CURL: Contrastive Unsupervised Representations for Reinforcement Learning",
+"Curiosity-Driven Exploration by Self-Supervised Prediction",
+"Reinforcement Learning with Augmented Data",
+"Dream to Control: Learning Behaviors by Latent Imagination",
+"Planning to Explore via Self-Supervised World Models",
+"A Simple Framework for Contrastive Learning of Visual Representations"
+],
+"c2d29e2b10572d229e83e8c0005f9b48223332eb": [
+"A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks",
+"Enhancing The Reliability of Out-of-distribution Image Detection in Neural Networks",
+"Densely Connected Convolutional Networks",
+"Generalized ODIN: Detecting Out-of-Distribution Image Without Learning From Out-of-Distribution Data",
+"Learning Multiple Layers of Features from Tiny Images",
+"LSUN: Construction of a Large-scale Image Dataset using Deep Learning with Humans in the Loop",
+"Reading Digits in Natural Images with Unsupervised Feature Learning",
+"On the Importance of Gradients for Detecting Distributional Shifts in the Wild"
+],
+"2e672cc541a0c39118746a4f86dcb65be52229c7": [
+"Speech Resynthesis from Discrete Disentangled Self-Supervised Representations",
+"HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units",
+"wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations",
+"Neural Analysis and Synthesis: Reconstructing Speech from Self-Supervised Representations",
+"DeCoAR 2.0: Deep Contextualized Acoustic Representations with Vector Quantization",
+"Pushing the Limits of Semi-Supervised Learning for Automatic Speech Recognition",
+"End-to-end text-dependent speaker verification",
+"SUPERB: Speech processing Universal PERformance Benchmark"
+],
+"30c6126b7bb567d06c5c62ad811175fd400a38f8": [
+"Optimizing loss functions through multi-variate taylor polynomial parameterization",
+"EfficientNetV2: Smaller Models and Faster Training",
+"Improved Training Speed, Accuracy, and Data Utilization Through Loss Function Optimization",
+"Focal Loss for Dense Object Detection",
+"Deep Residual Learning for Image Recognition",
+"ImageNet: A large-scale hierarchical image database",
+"RSN: Range Sparse Net for Efficient, Accurate LiDAR 3D Object Detection",
+"Microsoft COCO: Common Objects in Context"
+],
+"ebde9fbe26c8d3a04a3d159ad7d127ce2df7305c": [
+"BEVStereo: Enhancing Depth Estimation in Multi-view 3D Object Detection with Dynamic Temporal Stereo",
+"STS: Surround-view Temporal Stereo for Multi-view 3D Detection",
+"Diversity Matters: Fully Exploiting Depth Clues for Reliable Monocular 3D Object Detection",
+"BEVDepth: Acquisition of Reliable Depth for Multi-view 3D Object Detection",
+"BEVDet: High-performance Multi-camera 3D Object Detection in Bird-Eye-View",
+"PETR: Position Embedding Transformation for Multi-View 3D Object Detection",
+"MVSNet: Depth Inference for Unstructured Multi-view Stereo",
+"Monocular 3D Object Detection with Depth from Motion"
+],
+"efbe9f591090018f78b42c84613c8afda9292fdb": [
+"Training data-efficient image transformers & distillation through attention",
+"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+"The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+"Deep Compression: Compressing Deep Neural Network with Pruning, Trained Quantization and Huffman Coding",
+"To prune, or not to prune: exploring the efficacy of pruning for model compression",
+"Do We Actually Need Dense Over-Parameterization? In-Time Over-Parameterization in Sparse Training",
+"Importance Estimation for Neural Network Pruning",
+"Are Sixteen Heads Really Better than One?"
+],
+"b7e531104c95eb67ce6c20d6dc1318e8bf837bf8": [
+"Multi-Task Learning as Multi-Objective Optimization",
+"Gradient Surgery for Multi-Task Learning",
+"GradNorm: Gradient Normalization for Adaptive Loss Balancing in Deep Multitask Networks",
+"End-To-End Multi-Task Learning With Attention",
+"Multi-Task Learning for Dense Prediction Tasks: A Survey",
+"Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning",
+"Adam: A Method for Stochastic Optimization"
+],
+"91b81bfafd2da1fd2c3fadee5cfd08608d27c4c3": [
+"It Has Potential: Gradient-Driven Denoisers for Convergent Solutions to Inverse Problems",
+"TFPnP: Tuning-free Plug-and-Play Proximal Algorithm with Applications to Inverse Imaging Problems",
+"Learning Deep CNN Denoiser Prior for Image Restoration",
+"Plug-and-Play Image Restoration With Deep Denoiser Prior",
+"Beyond a Gaussian Denoiser: Residual Learning of Deep CNN for Image Denoising",
+"Plug-and-Play Methods Provably Converge with Properly Trained Denoisers",
+"The Little Engine That Could: Regularization by Denoising (RED)",
+"Accelerated Proximal Gradient Methods for Nonconvex Programming"
+],
+"2f4c451922e227cbbd4f090b74298445bbd900d0": [
+"Diffusion Models Beat GANs on Image Synthesis",
+"Score-Based Generative Modeling through Stochastic Differential Equations",
+"Cascaded Diffusion Models for High Fidelity Image Generation",
+"ImageNet: A large-scale hierarchical image database",
+"Gotta Go Fast When Generating Data with Score-Based Models",
+"Classifier-Free Diffusion Guidance",
+"Improved Denoising Diffusion Probabilistic Models",
+"Learning Multiple Layers of Features from Tiny Images"
+],
+"1a35db70975ab084ee714673c7f1dd5603ab2839": [
+"Deep learning for multi-year ENSO forecasts",
+"Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting",
+"SEVIR : A Storm Event Imagery Dataset for Deep Learning Applications in Radar and Satellite Meteorology",
+"PredRNN: A Recurrent Neural Network for Spatiotemporal Predictive Learning",
+"Rainformer: Features Extraction Balanced Network for Radar-Based Precipitation Nowcasting",
+"Eidetic 3D LSTM: A Model for Video Prediction and Beyond",
+"Axial Attention in Multidimensional Transformers",
+"Disentangling Physical Dynamics From Unknown Factors for Unsupervised Video Prediction"
+],
+"c295391129426d89ec58cebb049d1cd2e976deec": [
+"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+"Training data-efficient image transformers & distillation through attention",
+"PACT: Parameterized Clipping Activation for Quantized Neural Networks",
+"Pre-Trained Image Processing Transformer",
+"End-to-End Object Detection with Transformers",
+"Deformable DETR: Deformable Transformers for End-to-End Object Detection",
+"Data-Free Quantization Through Weight Equalization and Bias Correction"
+],
+"d1ca82960da359427557189f95e1c4037ddab5fc": [
+"Diffusion Models Beat GANs on Image Synthesis",
+"Unpaired Image-to-Image Translation using Adversarial Consistency Loss",
+"Denoising Diffusion Implicit Models",
+"Likelihood Training of Schrödinger Bridge using Forward-Backward SDEs Theory",
+"Generative Adversarial Networks",
+"Augmented CycleGAN: Learning Many-to-Many Mappings from Unpaired Data",
+"On the Relation Between Optimal Transport and Schrödinger Bridges: A Stochastic Control Viewpoint",
+"Score-Based Generative Modeling through Stochastic Differential Equations"
+],
+"6a2cde371246ed0a6f87bd2fd1bf6c32971120e9": [
+"FedGraphNN: A Federated Learning System and Benchmark for Graph Neural Networks",
+"Inductive Representation Learning on Large Graphs",
+"Federated Machine Learning",
+"Conditional Structure Generation through Graph Variational Generative Adversarial Nets",
+"Communication-Efficient Learning of Deep Networks from Decentralized Data",
+"PipeTransformer: Automated Elastic Pipelining for Distributed Training of Transformers"
+],
+"972706306f85b1bfb40c7d35c796ad5174eb0c9c": [
+"DeBERTa: Decoding-enhanced BERT with Disentangled Attention",
+"XLNet: Generalized Autoregressive Pretraining for Language Understanding",
+"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+"5分で分かる!? 有名論文ナナメ読み：Jacob Devlin et al. : BERT : Pre-training of Deep Bidirectional Transformers for Language Understanding",
+"XNLI: Evaluating Cross-lingual Sentence Representations",
+"GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding",
+"Unsupervised Cross-lingual Representation Learning at Scale",
+"SWAG: A Large-Scale Adversarial Dataset for Grounded Commonsense Inference"
+],
+"7e839c2667479d91e21e84583c27257dc7dc1a36": [
+"Diffusion Models Beat GANs on Image Synthesis",
+"Large Scale GAN Training for High Fidelity Natural Image Synthesis",
+"Learning to Efficiently Sample from Diffusion Probabilistic Models",
+"Demystifying MMD GANs",
+"Maximum Likelihood Training of Score-Based Diffusion Models",
+"Denoising Diffusion Probabilistic Models",
+"Denoising Diffusion Implicit Models",
+"Improved Denoising Diffusion Probabilistic Models"
+],
+"c1a4fb211cf995b1af1247a152fcc145594ec13b": [
+"ScanQA: 3D Question Answering for Spatial Scene Understanding",
+"Visual7W: Grounded Question Answering in Images",
+"Embodied Question Answering",
+"VQA: Visual Question Answering",
+"Transform-Retrieve-Generate: Natural Language-Centric Outside-Knowledge Visual Question Answering",
+"ScanNet: Richly-Annotated 3D Reconstructions of Indoor Scenes",
+"ScanRefer: 3D Object Localization in RGB-D Scans using Natural Language",
+"ReferIt3D: Neural Listeners for Fine-Grained 3D Object Identification in Real-World Scenes"
+],
+"32e89d4d1225f3e02ac38ec93efc39fb61ccdde8": [
+"Learning Transferable Visual Models From Natural Language Supervision",
+"Microsoft COCO Captions: Data Collection and Evaluation Server",
+"Representation Degeneration Problem in Training Natural Language Generation Models",
+"On the Sentence Embeddings from BERT for Semantic Textual Similarity"
+],
+"0f1402c536cc3cbbcb73b06f96289e50a34ca3cf": [
+"Off-Policy Deep Reinforcement Learning without Exploration",
+"Advantage-Weighted Regression: Simple and Scalable Off-Policy Reinforcement Learning",
+"Accelerating Online Reinforcement Learning with Offline Datasets",
+"BAIL: Best-Action Imitation Learning for Batch Deep Reinforcement Learning",
+"Behavior Regularized Offline Reinforcement Learning",
+"Offline Reinforcement Learning with Value-based Episodic Memory",
+"Offline Reinforcement Learning with Implicit Q-Learning",
+"Conservative Q-Learning for Offline Reinforcement Learning"
+],
+"8f4bc7e92526faeb65fabd60e5d8c86392fce414": [
+"Sequence-to-Sequence Piano Transcription with Transformers",
+"Enabling Factorized Piano Music Modeling and Generation with the MAESTRO Dataset",
+"Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+"Learning Features of Music from Scratch",
+"Cutting Music Source Separation Some Slakh: A Dataset to Study the Impact of Training Data Quality and Quantity",
+"mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer",
+"Creating a Multitrack Classical Music Performance Dataset for Multimodal Music Analysis: Challenges, Insights, and Applications",
+"Simultaneous Separation and Transcription of Mixtures with Multiple Polyphonic and Percussive Instruments"
+],
+"71a1503732902d925993e09d8af9f209932ba978": [
+"PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space",
+"KPConv: Flexible and Deformable Convolution for Point Clouds",
+"Attention is All you Need",
+"4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks",
+"Exploring Self-Attention for Image Recognition"
+],
+"23abe79046d7f7b430d5d21b6a93598d0aa1b9c2": [
+"Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+"Policy Finetuning: Bridging Sample-Efficient Offline and Online Reinforcement Learning",
+"Conservative Q-Learning for Offline Reinforcement Learning",
+"Bellman-consistent Pessimism for Offline Reinforcement Learning",
+"A Minimalist Approach to Offline Reinforcement Learning",
+"MOPO: Model-based Offline Policy Optimization",
+"COMBO: Conservative Offline Model-Based Policy Optimization",
+"Deep Exploration via Bootstrapped DQN"
+],
+"433000baf18bb4403681fde5740bccd1fa2034a9": [
+"Communication-Efficient Learning of Deep Networks from Decentralized Data",
+"Advances and Open Problems in Federated Learning",
+"SCAFFOLD: Stochastic Controlled Averaging for On-Device Federated Learning",
+"Federated Learning: Challenges, Methods, and Future Directions",
+"Adaptive Federated Optimization",
+"On the Linear Speedup Analysis of Communication Efficient Momentum SGD for Distributed Non-Convex Optimization",
+"Federated Optimization in Heterogeneous Networks",
+"LoAdaBoost: Loss-Based AdaBoost Federated Machine Learning on medical Data"
+],
+"40717baa413da976571bf82410ea5542b0be86db": [
+"End-to-End Urban Driving by Imitating a Reinforcement Learning Coach",
+"End-to-End Driving Via Conditional Imitation Learning",
+"Multi-task Learning with Future States for Vision-Based Autonomous Driving",
+"Learning to drive from a world on rails",
+"NEAT: Neural Attention Fields for End-to-End Autonomous Driving",
+"Learning from All Vehicles",
+"Model Predictive Control",
+"autonomous driving leaderboard"
+],
+"996445d847f06e99b0bd259345408a0cf1bce87e": [
+"Editing Factual Knowledge in Language Models",
+"Knowledge Neurons in Pretrained Transformers",
+"GPT-J-6B: A 6 Billion Parameter Autoregressive Language Model",
+"Modifying Memories in Transformer Models",
+"How Can We Know What Language Models Know?",
+"Language Models as Knowledge Bases?",
+"Transformer Feed-Forward Layers Are Key-Value Memories",
+"Axiomatic Attribution for Deep Networks"
+],
+"775a6e0f9104b282ed867871d743e3afd1e66d96": [
+"Weisfeiler and Leman Go Neural: Higher-order Graph Neural Networks",
+"How Powerful are Graph Neural Networks?",
+"Semi-Supervised Classification with Graph Convolutional Networks",
+"The Surprising Power of Graph Neural Networks with Random Node Initialization",
+"On the equivalence between graph isomorphism testing and function approximation with GNNs",
+"Distance Encoding -- Design Provably More Powerful GNNs for Structural Representation Learning"
+],
+"eee1a516cb9a5cc3ac41dd3edd9b7d3727f7dd73": [
+"Conservative Q-Learning for Offline Reinforcement Learning",
+"Off-Policy Deep Reinforcement Learning without Exploration",
+"Stabilizing Off-Policy Q-Learning via Bootstrapping Error Reduction",
+"Behavior Regularized Offline Reinforcement Learning",
+"Imitation Learning via Off-Policy Distribution Matching",
+"Safe Policy Improvement with Baseline Bootstrapping",
+"Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+"AlgaeDICE: Policy Gradient from Arbitrary Experience"
+],
+"f671a09e3e5922e6d38cb77dda8d76d5ceac2a27": [
+"Diffusion Models Beat GANs on Image Synthesis",
+"In-Domain GAN Inversion for Real Image Editing",
+"StyleSpace Analysis: Disentangled Controls for StyleGAN Image Generation",
+"SC-FEGAN: Face Editing Generative Adversarial Network With User’s Sketch and Color",
+"Analyzing and Improving the Image Quality of StyleGAN",
+"SEAN: Image Synthesis With Semantic Region-Adaptive Normalization",
+"Image-to-Image Translation with Conditional Adversarial Networks",
+"DeFLOCNet: Deep Image Editing via Flexible Low-level Controls"
+],
+"5a77b508302771fc083bf24e0bcda8553c9b5421": [
+"Transformer-XL: Attentive Language Models beyond a Fixed-Length Context",
+"Long Range Language Modeling via Gated State Spaces",
+"The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+"Efficiently Modeling Long Sequences with Structured State Spaces",
+"Language Models are Few-Shot Learners",
+"Using Fast Weights to Attend to the Recent Past",
+"FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+"General-purpose, long-context autoregressive modeling with Perceiver AR"
+],
+"db739fcae6b3b1f6b1a686ae98026a3833e5fd79": [
+"The Generalization Error of Random Features Regression: Precise Asymptotics and the Double Descent Curve",
+"The Gaussian equivalence of generative models for learning with two-layer neural networks",
+"Spectrum Dependent Learning Curves in Kernel Regression and Wide Neural Networks",
+"A Precise Performance Analysis of Learning with Random Features",
+"Generalization error in high-dimensional perceptrons: Approaching Bayes error with convex optimization",
+"Statistical Mechanics of Learning",
+"Random Features for Large-Scale Kernel Machines",
+"Precise Error Analysis of Regularized  $M$ -Estimators in High Dimensions"
+],
+"77e8c2d78638056cd7a347d7c6e36406ca176dbd": [
+"Dynamic Convolution: Attention Over Convolution Kernels",
+"ECA-Net: Efficient Channel Attention for Deep Convolutional Neural Networks",
+"CondConv: Conditionally Parameterized Convolutions for Efficient Inference",
+"MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+"ShuffleNet: An Extremely Efficient Convolutional Neural Network for Mobile Devices",
+"Rethinking the Inception Architecture for Computer Vision",
+"Weight Excitation: Built-in Attention Mechanisms in Convolutional Neural Networks",
+"Gather-Excite: Exploiting Feature Context in Convolutional Neural Networks"
+],
+"c3b4ad89bc1c76892a5dd62881663b229b9a7826": [
+"Deep Learning with Differential Privacy",
+"The Price of Differential Privacy for Online Learning",
+"Tempered Sigmoid Activations for Deep Learning with Differential Privacy",
+"Making the Shoe Fit: Architectures, Initializations, and Tuning for Learning with Privacy",
+"Private Empirical Risk Minimization: Efficient Algorithms and Tight Error Bounds",
+"Amplification by Shuffling: From Local to Central Differential Privacy via Anonymity",
+"Learning Differentially Private Recurrent Language Models",
+"Calibrating Noise to Sensitivity in Private Data Analysis"
+],
+"3a1efac4a8aa2f40a8128e034c01f18660652dd5": [
+"CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation",
+"Unsupervised Translation of Programming Languages",
+"The adverse effects of code duplication in machine learning models of code",
+"Pre-training text encoders as discriminators rather than generators",
+"RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+"A Systematic Review on Code Clone Detection",
+"Cross-lingual Language Model Pretraining"
+],
+"d49a230b7718bd82fd7816d9d78e3ebd49118d2a": [
+"Again-VC: A One-Shot Voice Conversion Using Activation Guidance and Adaptive Instance Normalization",
+"Grad-TTS: A Diffusion Probabilistic Model for Text-to-Speech",
+"One-shot Voice Conversion by Separating Speaker and Content Representations with Instance Normalization",
+"Any-to-Many Voice Conversion With Location-Relative Sequence-to-Sequence Modeling",
+"VQMIVC: Vector Quantization and Mutual Information-Based Unsupervised Speech Representation Disentanglement for One-shot Voice Conversion",
+"Fragmentvc: Any-To-Any Voice Conversion by End-To-End Extracting and Fusing Fine-Grained Voice Fragments with Attention",
+"Score-Based Generative Modeling through Stochastic Differential Equations",
+"CSTR VCTK Corpus: English Multi-speaker Corpus for CSTR Voice Cloning Toolkit (version 0.92)"
+],
+"4d4e5c0c691e42b7078208598d585caacc2e34c2": [
+"Fine-Pruning: Defending Against Backdooring Attacks on Deep Neural Networks",
+"Targeted Backdoor Attacks on Deep Learning Systems Using Data Poisoning",
+"Reflection Backdoor: A Natural Backdoor Attack on Deep Neural Networks",
+"Detecting Backdoor Attacks on Deep Neural Networks by Activation Clustering",
+"DeepInspect: A Black-box Trojan Detection and Mitigation Framework for Deep Neural Networks",
+"Defending Neural Backdoors via Generative Distribution Modeling",
+"Removing Backdoor-Based Watermarks in Neural Networks with Limited Data",
+"Trojaning Attack on Neural Networks"
+],
+"9e5dbe73428e4ae2aff17f2fd286126b449a52b5": [
+"PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting",
+"Modeling Indirect Illumination for Inverse Rendering",
+"Optimally combining sampling techniques for Monte Carlo rendering",
+"Extracting Triangular 3D Models, Materials, and Lighting From Images",
+"NeRD: Neural Reflectance Decomposition from Image Collections",
+"Tanks and temples: Benchmarking large-scale scene reconstruction",
+"Deep Marching Tetrahedra: a Hybrid Representation for High-Resolution 3D Shape Synthesis",
+"NeRFactor: Neural Factorization of Shape and Reﬂectance under an Unknown Illumination"
+],
+"d7614ce109ae6bbfac6fa5908f42186fea53c611": [
+"Amortized Implicit Differentiation for Stochastic Bilevel Optimization",
+"Closing the Gap: Tighter Analysis of Alternating Stochastic Gradient Methods for Bilevel Problems",
+"Provably Faster Algorithms for Bilevel Optimization",
+"A Two-Timescale Framework for Bilevel Optimization: Complexity Analysis and Application to Actor-Critic",
+"A Fully Single Loop Algorithm for Bilevel Optimization without Hessian Inverse",
+"Bilevel Optimization: Convergence Analysis and Enhanced Design",
+"Approximation Methods for Bilevel Programming",
+"SAGA: A Fast Incremental Gradient Method With Support for Non-Strongly Convex Composite Objectives"
+],
+"2dcc6d63e840217306ecdef527ca66706eddc2cb": [
+"Pruning Convolutional Neural Networks for Resource Efficient Inference",
+"Learning Efficient Convolutional Networks through Network Slimming",
+"ThiNet: A Filter Level Pruning Method for Deep Neural Network Compression",
+"Channel Pruning for Accelerating Very Deep Neural Networks",
+"Discrimination-aware Channel Pruning for Deep Neural Networks",
+"Accelerating Convolutional Networks via Global & Dynamic Filter Pruning",
+"Gate Decorator: Global Filter Pruning Method for Accelerating Deep Convolutional Neural Networks",
+"MetaPruning: Meta Learning for Automatic Neural Network Channel Pruning"
+],
+"767d7a843c6ab60b1917127670e575ff7053f6bd": [
+"High-Fidelity Generative Image Compression",
+"Channel-Wise Autoregressive Entropy Models for Learned Image Compression",
+"Neural Data-Dependent Transform for Learned Image Compression",
+"Learned Image Compression With Discretized Gaussian Mixture Likelihoods and Attention Modules",
+"Generative Adversarial Networks for Extreme Learned Image Compression",
+"Joint Autoregressive and Hierarchical Priors for Learned Image Compression",
+"Universal Rate-Distortion-Perception Representations for Lossy Compression",
+"Rethinking Lossy Compression: The Rate-Distortion-Perception Tradeoff"
+],
+"91b32fc0a23f0af53229fceaae9cce43a0406d2e": [
+"Improved Denoising Diffusion Probabilistic Models",
+"Denoising Diffusion Probabilistic Models",
+"Denoising Diffusion Implicit Models",
+"Score-Based Generative Modeling through Stochastic Differential Equations",
+"Argmax Flows and Multinomial Diffusion: Towards Non-Autoregressive Language Models",
+"Improved Techniques for Training GANs",
+"Deep Unsupervised Learning using Nonequilibrium Thermodynamics",
+"GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium"
+],
+"b3bee2d9bec8f4b28eaaab963cc63eec6b0ee744": [
+"Ref-NeRF: Structured View-Dependent Appearance for Neural Radiance Fields",
+"Neural Rays for Occlusion-aware Image-based Rendering",
+"Light Field Neural Rendering",
+"NeX: Real-time View Synthesis with Neural Basis Expansion",
+"Generalizable Patch-Based Neural Rendering",
+"Scene Representation Transformer: Geometry-Free Novel View Synthesis Through Set-Latent Scene Representations",
+"Depth-supervised NeRF: Fewer Views and Faster Training for Free",
+"Neural 3D Mesh Renderer"
+],
+"362cc80481b288874af0428107ab31e955dcf09f": [
+"Behavior Regularized Offline Reinforcement Learning",
+"Conservative Q-Learning for Offline Reinforcement Learning",
+"Off-Policy Deep Reinforcement Learning without Exploration",
+"Soft Actor-Critic Algorithms and Applications",
+"D4RL: Datasets for Deep Data-Driven Reinforcement Learning"
+],
+"dc9a76b7cb690e6a95f0f07bb3d4fabb7181b68d": [
+"LRS3-TED: a large-scale dataset for visual speech recognition",
+"LiRA: Learning Visual Speech Representations from Audio through Self-supervision",
+"Deep Audio-Visual Speech Recognition",
+"ASR is All You Need: Cross-Modal Distillation for Lip Reading",
+"HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units",
+"Lipreading Using Temporal Convolutional Networks",
+"Recurrent Neural Network Transducer for Audio-Visual Speech Recognition",
+"End-To-End Audio-Visual Speech Recognition with Conformers"
+],
+"b2289d0d6fb5600eb0c4d42a828c31a615893e51": [
+"VideoMAE: Masked Autoencoders are Data-Efficient Learners for Self-Supervised Video Pre-Training",
+"Bigearthnet: A Large-Scale Benchmark Archive for Remote Sensing Image Understanding",
+"EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification",
+"Masked Autoencoders Are Scalable Vision Learners",
+"Seasonal Contrast: Unsupervised Pre-Training from Uncurated Remote Sensing Data",
+"ImageNet: A large-scale hierarchical image database",
+"Deep Residual Learning for Image Recognition",
+"Momentum Contrast for Unsupervised Visual Representation Learning"
+],
+"4e5dff8d9db8ee21b636e9bf93a2fc96999079aa": [
+"PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
+"PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space",
+"Relation-Shape Convolutional Neural Network for Point Cloud Analysis",
+"DensePoint: Learning Densely Contextual Representation for Efficient Point Cloud Processing",
+"Dynamic Graph CNN for Learning on Point Clouds",
+"Deep Learning on Point Sets for 3 D Classification and Segmentation",
+"PointASNL: Robust Point Clouds Processing Using Nonlocal Neural Networks With Adaptive Sampling",
+"Point convolutional neural networks by extension operators"
+],
+"87e879c2465b2414a58dd3a1184f8b346d48f3e7": [
+"Learning 2-opt Heuristics for the Traveling Salesman Problem via Deep Reinforcement Learning",
+"TSPLIB - A Traveling Salesman Problem Library",
+"New benchmark instances for the Capacitated Vehicle Routing Problem",
+"UvA-DARE ( Digital Academic Repository ) Attention , learn to solve routing problems !",
+"Learning to Perform Local Rewriting for Combinatorial Optimization",
+"POMO: Policy Optimization with Multiple Optima for Reinforcement Learning"
+],
+"fa4c0b15de0f271d2dfa7f6b8828893f2069bf67": [
+"Accelerating Neural Architecture Search using Performance Prediction",
+"Revisiting the Train Loss: an Efficient Performance Estimator for Neural Architecture Search",
+"NAS-Bench-301 and the Case for Surrogate Benchmarks for Neural Architecture Search",
+"Bridging the Gap between Sample-based and One-shot Neural Architecture Search with BONAS",
+"Efficient Neural Architecture Search via Parameter Sharing",
+"BANANAS: Bayesian Optimization with Neural Architectures for Neural Architecture Search",
+"NAS-Bench-NLP: Neural Architecture Search Benchmark for Natural Language Processing",
+"Semi-Supervised Neural Architecture Search"
+],
+"876eb375cb7b365475040046df669c039ad54202": [
+"Evaluating Large Language Models Trained on Code",
+"Program Synthesis with Large Language Models",
+"CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis",
+"Fault-Aware Neural Code Rankers",
+"Competition-level code generation with AlphaCode",
+"A Conversational Paradigm for Program Synthesis"
+],
+"a82ae40ecc5ea5e33b52c87c9464510cab7bf9d9": [
+"ASAM: Adaptive Sharpness-Aware Minimization for Scale-Invariant Learning of Deep Neural Networks",
+"Sharpness-Aware Minimization for Efficiently Improving Generalization",
+"On Large-Batch Training for Deep Learning: Generalization Gap and Sharp Minima",
+"Wide Residual Networks",
+"Regularizing Neural Networks via Adversarial Model Perturbation",
+"Deep Residual Learning for Image Recognition",
+"When Vision Transformers Outperform ResNets without Pretraining or Strong Data Augmentations",
+"Deep Pyramidal Residual Networks"
+],
+"42a14d824caa3348046eb34c37e2ab7985faa7a3": [
+"PaLM: Scaling Language Modeling with Pathways",
+"SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+"Orca: A Distributed Serving System for Transformer-Based Generative Models",
+"Holistic Evaluation of Language Models",
+"Petals: Collaborative Inference and Fine-tuning of Large Models",
+"SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient",
+"DeepSpeed- Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale",
+"ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers"
+],
+"9283b8c7e6ad6ae86be059a26595de0d7a427a10": [
+"Can Language Models Solve Graph Problems in Natural Language?",
+"PaLM: Scaling Language Modeling with Pathways",
+"Language Models are Few-Shot Learners"
+],
+"df958800014d310b6df34ad83d771314d68fbb2d": [
+"LAION-5B: An open large-scale dataset for training next generation image-text models",
+"Learning Transferable Visual Models From Natural Language Supervision",
+"Flamingo: a Visual Language Model for Few-Shot Learning",
+"RetinaFace: Single-Shot Multi-Level Face Localisation in the Wild",
+"Latent Dirichlet Allocation"
+],
+"017010b941d902a467f6d329ae5e74fd67e67912": [
+"LoRA: Low-Rank Adaptation of Large Language Models",
+"GLM-130B: An Open Bilingual Pre-trained Model",
+"Stanford alpaca: An instruction-following llama model"
+],
+"28f735d4f08b9cd04a46ce83fbb9ced0734f9bb3": [
+"DocVQA: A Dataset for VQA on Document Images",
+"SlideVQA: A Dataset for Document Visual Question Answering on Multiple Images",
+"Hierarchical multimodal transformers for Multi-Page DocVQA",
+": An ocr-free large multimodal model for",
+"Towards Complex Document Understanding By Discrete Reasoning",
+"Document Understanding Dataset and Evaluation (DUDE)",
+"InternLM-XComposer2-4KHD: A Pioneering Large Vision-Language Model Handling Resolutions from 336 Pixels to 4K HD",
+"VisualWebBench: How Far Have Multimodal LLMs Evolved in Web Page Understanding and Grounding?"
+],
+"0bfc804e31eecfd77f45e4ee7f4d629fffdcd628": [
+"Gorilla: Large Language Model Connected with Massive APIs",
+"Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+"LANGUAGE MODELS",
+"Vicuna: An open-source chatbot impressing gpt-4 with 90%* chatgpt quality"
+],
+"c064de2c71ebc5cf05493f49dc312b033c36b3b9": [
+"Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos",
+"Phenaki: Variable Length Video Generation From Open Domain Textual Description",
+"MaskViT: Masked Visual Pre-Training for Video Prediction",
+"Leveraging Procedural Generation to Benchmark Reinforcement Learning",
+"RT-1: Robotics Transformer for Real-World Control at Scale",
+"MaskGIT: Masked Generative Image Transformer"
+],
+"0c26bfc15a7caecce0ed4567dc2f2909b80e5bdd": [
+"LAION-5B: An open large-scale dataset for training next generation image-text models",
+"BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+"Character-level Convolutional Networks for Text Classification",
+"Toward Human Readable Prompt Tuning: Kubrick's The Shining is a good movie, and a good prompt too?"
+],
+"c0605c96870e59b4caf2247a98c6bd3aad25882f": [
+"GAMA: A Large Audio-Language Model with Advanced Audio Understanding and Complex Reasoning Abilities",
+"CompA: Addressing the Gap in Compositional Reasoning in Audio-Language Models",
+"MERT: Acoustic Music Understanding Model with Large-Scale Self-supervised Training",
+"Audio Entailment: Assessing Deductive Reasoning for Audio Understanding",
+"MMMU: A Massive Multi-Discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI",
+"Music Understanding LLaMA: Advancing Text-to-Music Generation with Question Answering and Captioning",
+"Listen, Think, and Understand",
+"Qwen2-Audio Technical Report"
+],
+"5682daa63e1ffa2153384ba40a4a204b2bdc5446": [
+"Fast-classifying, high-accuracy spiking deep networks through weight and threshold balancing",
+"Spiking Deep Convolutional Neural Networks for Energy-Efficient Object Recognition",
+"Theory and Tools for the Conversion of Analog to Spiking Convolutional Neural Networks",
+"Optimal Conversion of Conventional Artificial Neural Networks to Spiking Neural Networks",
+"RMP-SNN: Residual Membrane Potential Neuron for Enabling Deeper High-Accuracy and Low-Latency Spiking Neural Network",
+"Very Deep Convolutional Networks for Large-Scale Image Recognition",
+"Learning Multiple Layers of Features from Tiny Images",
+"Stochastic Gradient Descent Tricks"
+],
+"ad22af138fa1d1490cda0301abf8159a7c30c5a2": [
+"Large-Scale Contrastive Language-Audio Pretraining with Feature Fusion and Keyword-to-Caption Augmentation",
+"HEAR: Holistic Evaluation of Audio Representations",
+"CLAP Learning Audio Concepts from Natural Language Supervision",
+"Multimodal Few-Shot Learning with Frozen Language Models",
+"Clotho-AQA: A Crowdsourced Dataset for Audio Question Answering",
+"Flamingo: a Visual Language Model for Few-Shot Learning",
+"Audio Retrieval with WavText5K and CLAP Training",
+"ClipCap: CLIP Prefix for Image Captioning"
+],
+"7754ac3e8ff1286f17593159781487543cdddaba": [
+"QUIK: Towards End-to-end 4-Bit Inference on Generative Large Language Models",
+"Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning",
+"An Adversarial Winograd Schema Challenge at Scale",
+"Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge",
+"PIQA: Reasoning about Physical Commonsense in Natural Language",
+"HellaSwag: Can a Machine Really Finish Your Sentence?"
+],
+"ed1643e6ac201a38767ae24ee07aeda6837068ea": [
+"Feature 3DGS: Supercharging 3D Gaussian Splatting to Enable Distilled Feature Fields",
+"LangSplat: 3D Language Gaussian Splatting",
+"Segment Anything"
+],
+"e586a4591ba0303b769f2c07cbddaf1899cb72e4": [
+"Algorithm and Hardness for Dynamic Attention Maintenance in Large Language Models",
+"Holistic Evaluation of Language Models",
+"Fast Attention Requires Bounded Entries",
+"GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding",
+"Distilling Task-Specific Knowledge from BERT into Simple Neural Networks",
+"Abstractive Text Summarization using Sequence-to-sequence RNNs and Beyond",
+"Don’t Give Me the Details, Just the Summary! Topic-Aware Convolutional Neural Networks for Extreme Summarization",
+"LLaMA: Open and Efficient Foundation Language Models"
+],
+"94972e30504017156ef5b5debc419bf6edc67384": [
+"SEED-Bench: Benchmarking Multimodal LLMs with Generative Comprehension",
+"GQA: A New Dataset for Real-World Visual Reasoning and Compositional Question Answering",
+"Making the V in VQA Matter: Elevating the Role of Image Understanding in Visual Question Answering",
+"MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models",
+"InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning",
+"OpenFlamingo: An Open-Source Framework for Training Large Autoregressive Vision-Language Models",
+"Multimodal Few-Shot Learning with Frozen Language Models",
+"Flamingo: a Visual Language Model for Few-Shot Learning"
+],
+"9a75e23639bfcc3a51da57a3b682a984d1d8ac0b": [
+"Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+"World of Bits: An Open-Domain Platform for Web-Based Agents",
+"Large Language Models are Zero-Shot Reasoners",
+"Understanding HTML with Large Language Models",
+"Reinforcement Learning on Web Interfaces Using Workflow-Guided Exploration",
+"Learning to Navigate the Web",
+"A data-driven approach for learning to control computers",
+"Training Verifiers to Solve Math Word Problems"
+],
+"22ab4219371366a4e890382bc0ca606130840ca7": [
+"Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+"RRHF: Rank Responses to Align Language Models with Human Feedback without tears",
+"SLiC-HF: Sequence Likelihood Calibration with Human Feedback",
+"Proximal Policy Optimization Algorithms",
+"Learning to summarize from human feedback",
+"Llama 2: Open Foundation and Fine-Tuned Chat Models",
+"Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+"Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback"
+],
+"5728ecb3a11c1586c4ae53e11ab395a0263eb5f4": [
+"Multi-Concept Customization of Text-to-Image Diffusion",
+"Low-rank adaptation for fast text-to-image diffusion fine-tuning",
+"Training-Free Structured Diffusion Guidance for Compositional Text-to-Image Synthesis",
+"An Image is Worth One Word: Personalizing Text-to-Image Generation using Textual Inversion",
+"P+: Extended Textual Conditioning in Text-to-Image Generation",
+"High-Resolution Image Synthesis with Latent Diffusion Models",
+"Learning Transferable Visual Models From Natural Language Supervision"
+],
+"c757ae0cbff28b65aba40a92ba0d09b0f65a6c27": [
+"Remember What You Want to Forget: Algorithms for Machine Unlearning",
+"Making AI Forget You: Data Deletion in Machine Learning",
+"Inexact Unlearning Needs More Careful Evaluations to Avoid a False Sense of Privacy",
+"Detecting Pretraining Data from Large Language Models",
+"Approximate Data Deletion from Machine Learning Models: Algorithms and Evaluations",
+"Federated Unlearning",
+"Adaptive Machine Unlearning",
+"TOFU: A Task of Fictitious Unlearning for LLMs"
+],
+"f421b314aaff48e463507034691cfdd3f93cd4c2": [
+"Diffusion Models Beat GANs on Image Synthesis",
+"High-Resolution Image Synthesis with Latent Diffusion Models",
+"Emerging Properties in Self-Supervised Vision Transformers",
+"[Et al].",
+"Γ and B"
+],
+"4780d0a027c5c5a8e01d7cf697f6296880ffc945": [
+"Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate",
+"Solving Quantitative Reasoning Problems with Language Models",
+"Fine-Tuning Language Models from Human Preferences",
+"Instruction-Following Agents with Jointly Pre-Trained Vision-Language Models",
+"The Society of Mind",
+"Deep Reinforcement Learning from Human Preferences",
+": REDUCE"
+],
+"7dc928f41e15f65f1267bd87b0fcfcc7e715cb56": [
+"The Capacity for Moral Self-Correction in Large Language Models",
+"Constitutional AI: Harmlessness from AI Feedback",
+"OpenAI",
+"Anthropic"
+],
+"bcdaf6c98ddbd6809cf6241aa77200d7394db163": [
+"Plug and Play Language Models: A Simple Approach to Controlled Text Generation",
+"Evaluating Large Language Models Trained on Code",
+"Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+"Training language models to follow instructions with human feedback",
+"Quark: Controllable Text Generation with Reinforced Unlearning",
+"LANGUAGE MODELS",
+"Language Models (Mostly) Know What They Know",
+"Teaching Models to Express Their Uncertainty in Words"
+],
+"ab649ecce8e85a7ac00e1cce9c1e4b605c1d8d0a": [
+"CodeS: Towards Building Open-source Language Models for Text-to-SQL",
+"Text-to-SQL Empowered by Large Language Models: A Benchmark Evaluation",
+"Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task",
+"Can LLM Already Serve as A Database Interface? A BIg Bench for Large-Scale Database Grounded Text-to-SQLs",
+"CHESS: Contextual Harnessing for Efficient SQL Synthesis",
+"Spider2-V: How Far Are Multimodal Agents From Automating Data Science and Engineering Workflows?",
+"Agent computer interfaces",
+"Gpt-4 technical report. arxiv 2303.08774"
+],
+"13a5140fc0b269c408ecfc666cb297410bc753c5": [
+"SegGPT: Segmenting Everything In Context",
+"FSS-1000: A 1000-Class Dataset for Few-Shot Segmentation",
+"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+"Personalize Segment Anything Model with One Shot",
+"Masked Autoencoders Are Scalable Vision Learners",
+"Feature Weighting and Boosting for Few-Shot Segmentation",
+"[Et al]."
+],
+"ad4beeecbdfc7dd238eb55e2b19113f62096d95b": [
+"DD-PPO: Learning Near-Perfect PointGoal Navigators from 2.5 Billion Frames",
+"Expressive Body Capture: 3D Hands, Face, and Body From a Single Image",
+"Human-level performance in 3D multiplayer games with population-based reinforcement learning",
+"Habitat Synthetic Scenes Dataset (HSSD-200): An Analysis of 3D Scene Scale and Realism Tradeoffs for ObjectGoal Navigation",
+"Long Short-Term Memory"
+],
+"5ba1525dc6d382ee0a4a1ca3c64fc5907ca64c67": [
+"Planting a SEED of Vision in Large Language Model",
+"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+"Microsoft COCO: Common Objects in Context",
+"Neural Discrete Representation Learning",
+"EVA-CLIP: Improved Training Techniques for CLIP at Scale",
+"High-Resolution Image Synthesis with Latent Diffusion Models"
+],
+"88f9af8b0a28e14c42d4f70ce2d911b51a06cd16": [
+"Universal and Transferable Adversarial Attacks on Aligned Language Models",
+"Shadow Alignment: The Ease of Subverting Safely-Aligned Language Models",
+"The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets",
+"Measuring Massive Multitask Language Understanding",
+"LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B",
+"Refusal mechanisms: initial experiments with Llama-2-7b-chat",
+"HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal",
+"Representation Engineering: A Top-Down Approach to AI Transparency"
+],
+"fbd49b25bdab98c171af49962a41139c73dacbde": [
+"Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+"Scaling Instruction-Finetuned Language Models",
+"How does GPT obtain its ability? tracing emergent abilities of language models to their sources",
+"Unifying Language Learning Paradigms"
+],
+"2b26b17fe3a909bc0f5408b3328308153b31f22e": [
+"Open-Vocabulary Semantic Segmentation with Mask-adapted CLIP",
+"FreeSeg: Unified, Universal and Open-Vocabulary Image Segmentation",
+"Open-Vocabulary Panoptic Segmentation with Text-to-Image Diffusion Models",
+"Microsoft COCO: Common Objects in Context",
+"Open-Vocabulary Universal Image Segmentation with MaskCLIP",
+"Side Adapter Network for Open-Vocabulary Semantic Segmentation",
+"Scaling Open-Vocabulary Image Segmentation with Image-Level Labels",
+"A Simple Baseline for Zero-shot Semantic Segmentation with Pre-trained Vision-language Model"
+],
+"ae736662f64d56f3ab1894fbd9c45f8f37251843": [
+"Training language models to follow instructions with human feedback",
+"Learning to summarize from human feedback",
+"CarperAI/trlx: v0.6.0: LLaMa (Alpaca), Benchmark Util"
+],
+"5356c3dac654854a0842753bcc2e3433dc4a2afd": [
+"DreamFusion: Text-to-3D using 2D Diffusion",
+"Score Jacobian Chaining: Lifting Pretrained 2D Diffusion Models for 3D Generation",
+"Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+"Magic3D: High-Resolution Text-to-3D Content Creation",
+"Stable-dreamfusion: Text-to-3d with stable-diffusion, 2022. https://github.com/ashawkey/stabledreamfusion",
+"Adding Conditional Control to Text-to-Image Diffusion Models",
+"Latent-NeRF for Shape-Guided Generation of 3D Shapes and Textures",
+"Learning Transferable Visual Models From Natural Language Supervision"
+],
+"1cc39f7691af0bc1061dda7897a3f62f098573d6": [
+"LAION-400M: Open Dataset of CLIP-Filtered 400 Million Image-Text Pairs",
+"Reproducible Scaling Laws for Contrastive Language-Image Learning",
+"Learning Transferable Visual Models From Natural Language Supervision",
+"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
+],
+"a05c0dd5a8bc70814517fb424cf55e94b4208e67": [
+"An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference Acceleration for Large Vision-Language Models",
+"Mini-Gemini: Mining the Potential of Multi-Modality Vision Language Models",
+"MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models",
+"GQA: A New Dataset for Real-World Visual Reasoning and Compositional Question Answering",
+"Evaluating Object Hallucination in Large Vision-Language Models",
+"Video-LLaVA: Learning United Visual Representation by Alignment Before Projection",
+"Towards VQA Models That Can Read",
+"Improved Baselines with Visual Instruction Tuning"
+],
+"21e3937cceb3320bdcdd4727b9e2b83b6529de8e": [
+"PixArt-α: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis",
+"Latte: Latent Diffusion Transformer for Video Generation",
+"EvalCrafter: Benchmarking and Evaluating Large Video Generation Models",
+"Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval"
+],
+"8bd6a2a89503be083176f2cc26fabedb79238cbd": [
+"BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+"Flamingo: a Visual Language Model for Few-Shot Learning",
+"Scaling Instruction-Finetuned Language Models",
+"Finetuned Language Models Are Zero-Shot Learners",
+"Visual Instruction Tuning",
+"LLaMA: Open and Efficient Foundation Language Models",
+"Vicuna"
+],
+"97b6f4357d1e3ab40a7ee60acb5260a948e3641d": [
+"LLM-Blender: Ensembling Large Language Models with Pairwise Ranking and Generative Fusion",
+"Llama 2: Open Foundation and Fine-Tuned Chat Models",
+"Scaling up Trustless DNN Inference with Zero-Knowledge Proofs",
+"BARTScore: Evaluating Generated Text as Text Generation",
+"Efficient Edge Inference by Selective Query"
+],
+"3af134a559a618b3185390646d49d1d4e7ffab45": [
+"ProlificDreamer: High-Fidelity and Diverse Text-to-3D Generation with Variational Score Distillation",
+"DreamFusion: Text-to-3D using 2D Diffusion",
+"Scaling up GANs for Text-to-Image Synthesis",
+"StyleNeRF: A Style-based 3D-Aware Generator for High-resolution Image Synthesis",
+"SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis",
+"High-Resolution Image Synthesis with Latent Diffusion Models",
+"Learning Transferable Visual Models From Natural Language Supervision",
+"GENERATIVE ADVERSARIAL NETS"
+],
+"4f601b4e561557c7a0bd5a741a54cabaec7dc70e": [
+"LLM+P: Empowering Large Language Models with Optimal Planning Proficiency",
+"On the Planning Abilities of Large Language Models - A Critical Investigation",
+"LANGUAGE MODELS"
+],
+"deb3fccb5b68041ea0f5c724f08b2d840fa51eaa": [
+"BeaverTails: Towards Improved Safety Alignment of LLM via a Human-Preference Dataset",
+"AEGIS: Online Adaptive AI Content Safety Moderation with Ensemble of LLM Experts",
+"Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+"XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+"HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal",
+"WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models",
+"Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned",
+"The measurement of interrater agreement"
+],
+"1b3a6efc7c68e8a2b350b4d07cdb50b6a48c6e3b": [
+"Training Region-Based Object Detectors with Online Hard Example Mining",
+"BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers",
+"OccFormer: Dual-path Transformer for Vision-based 3D Semantic Occupancy Prediction"
+],
+"8f7297454d7f44365b9bcda5ebb9439a43daf5e6": [
+"Navigating the Grey Area: Expressions of Overconfidence and Uncertainty in Language Models",
+"How Can We Know When Language Models Know? On the Calibration of Language Models for Question Answering",
+"Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+"Training Verifiers to Solve Math Word Problems",
+"Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+"Vicuna: An open-source chatbot impressing gpt-4 with 90%* chatgpt quality, March 2023",
+"Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles",
+"Language Models are Few-Shot Learners"
+],
+"0127ff209c2ee559c0a68daefc3fc9f263a6941f": [
+"Advancing Spiking Neural Networks Toward Deep Residual Learning",
+"Advancing Residual Learning towards Powerful Deep Spiking Neural Networks",
+"Deep Residual Learning in Spiking Neural Networks",
+"Attention Spiking Neural Networks",
+"Spikformer: When Spiking Neural Network Meets Transformer"
+],
+"9fa5d111ad8878c88c88cfba688cd306c2edd30b": [
+"Semantic Image Inversion and Editing using Rectified Stochastic Differential Equations",
+"Prompt-to-Prompt Image Editing with Cross Attention Control",
+"COVE: Unleashing the Diffusion Feature Correspondence for Consistent Video Editing"
+],
+"897940fb5dd4d739b88c4659c4565d05f48d06b8": [
+"Safety Assessment of Chinese Large Language Models",
+"Why Can GPT Learn In-Context? Language Models Secretly Perform Gradient Descent as Meta-Optimizers",
+"Training language models to follow instructions with human feedback",
+"Investigating the Existence of \"Secret Language\" in Language Models",
+"Introducing superalignment to ensure AI systems much smarter than humans follow human intent",
+"LLaMA: Open and Efficient Foundation Language Models",
+"Deep Reinforcement Learning from Human Preferences"
+],
+"faab24bc6cd4a4dea6e82420d145f08445c05fc7": [
+"SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot",
+"A Simple and Effective Pruning Approach for Large Language Models",
+"OPT: Open Pre-trained Transformer Language Models",
+"The Unreasonable Effectiveness of Random Pruning: Return of the Most Naive Baseline for Sparse Training",
+"LLaMA: Open and Efficient Foundation Language Models",
+"Pointer Sentinel Mixture Models"
+],
+"dc0c132b273456b288a785414db2fa72edf87b1a": [
+"DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation",
+"An Image is Worth One Word: Personalizing Text-to-Image Generation using Textual Inversion",
+"Prompt-to-Prompt Image Editing with Cross Attention Control",
+"High-Resolution Image Synthesis with Latent Diffusion Models",
+"Emerging Properties in Self-Supervised Vision Transformers",
+"Decoupled Weight Decay Regularization"
+],
+"1d40f07569482d24e3335ffb31394d4bf1567e6f": [
+"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+"Distilling Knowledge from Reader to Retriever for Question Answering",
+"Improving language models by retrieving from trillions of tokens",
+"Recursively Summarizing Books with Human Feedback",
+"Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+"LongT5: Efficient Text-To-Text Transformer for Long Sequences",
+"CoLT5: Faster Long-Range Transformers with Conditional Computation",
+"GPT-4 Technical Report"
+],
+"00c85c78a67dceb33621e36adef08b5d05c5251d": [
+"A Watermark for Large Language Models",
+"Paraphrasing evades detectors of AI-generated text, but retrieval is an effective defense",
+"Adversarial Watermarking Transformer: Towards Tracing Text Provenance with Data Hiding",
+"On the Possibilities of AI-Generated Text Detection",
+"DetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature",
+"Paraphrastic Representations at Scale",
+"Distribution-Free Statistical Tests"
+],
+"4761f173965195798cd3046ef4af608a83504e4d": [
+"Tune-A-Video: One-Shot Tuning of Image Diffusion Models for Text-to-Video Generation",
+"Text2Video-Zero: Text-to-Image Diffusion Models are Zero-Shot Video Generators",
+"Structure and Content-Guided Video Synthesis with Diffusion Models",
+"Pix2Video: Video Editing using Image Diffusion",
+"FateZero: Fusing Attentions for Zero-shot Text-based Video Editing",
+"Plug-and-Play Diffusion Features for Text-Driven Image-to-Image Translation",
+"Prompt-to-Prompt Image Editing with Cross Attention Control",
+"SDEdit: Guided Image Synthesis and Editing with Stochastic Differential Equations"
+]
+}
