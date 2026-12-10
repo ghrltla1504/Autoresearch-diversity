@@ -1,7 +1,7 @@
 """Recompute the main-sample rows of Table 1 from the stored paradigm labels.
 
-    python reproduce_main_results.py                    # main comparison
-    python reproduce_main_results.py --title-abstract   # ideas summarized from title and abstract only
+    python run.py                    # main comparison
+    python run.py --title-abstract   # ideas summarized from title and abstract only
 
 For every seed paper, n = 20 outputs are drawn without replacement from the human papers and from the
 AI ideas, R = 1,000 times. In each round alpha = exp(mean within-seed Shannon entropy of the paradigm

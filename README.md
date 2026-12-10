@@ -7,13 +7,13 @@ Code and data for "Many Ideas, Fewer Paradigms: Measuring the Within-Seed Divers
 Python 3.9 or later, standard library only. Takes about 15 seconds.
 
 ```bash
-python reproduce_main_results.py
+python run.py
 ```
 
 | Command | Reproduces |
 |---|---|
-| `python reproduce_main_results.py` | Table 1, main sample: human minus AI difference in α for two backbone LLMs and two judges (rows `two`), and the same with the primary label only (rows `one`) |
-| `python reproduce_main_results.py --title-abstract` | The check in which AI ideas are summarized from title and abstract only |
+| `python run.py` | Table 1, main sample: human minus AI difference in α for two backbone LLMs and two judges (rows `two`), and the same with the primary label only (rows `one`) |
+| `python run.py --title-abstract` | The check in which AI ideas are summarized from title and abstract only |
 
 Expected output of the first command (rows `two`):
 
